@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "474871350657",
+    "firebase_url": "https://tvsignage-87a9b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tvsignage-87a9b",
+    "storage_bucket": "tvsignage-87a9b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474871350657:android:bd6d464d008de563de5480",
+        "android_client_info": {
+          "package_name": "com.example.mytv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKt1JmpTmdwWZhx313SjAWz7w3OgiTmo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
